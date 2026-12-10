@@ -34,6 +34,10 @@ Then ask Claude to build something new. To make sure it always starts, you can a
 Before building anything new, use the passopasso skill.
 ```
 
+## Privacy
+
+Passopasso collects no data and makes no network calls. See [PRIVACY.md](PRIVACY.md).
+
 ## License
 
 MIT, © 2026 Stefano Roncari.
