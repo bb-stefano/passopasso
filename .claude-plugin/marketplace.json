@@ -1,0 +1,16 @@
+{
+  "name": "passopasso",
+  "owner": {
+    "name": "Stefano Roncari"
+  },
+  "plugins": [
+    {
+      "name": "passopasso",
+      "source": "./",
+      "description": "Step-by-step building with a visual mockup per phase."
+    }
+  ],
+  "metadata": {
+    "description": "Passopasso: step-by-step building with a visual mockup per phase."
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "name": "passopasso",
+  "displayName": "Passopasso",
+  "description": "Step-by-step building with a visual mockup per phase: Claude splits every new build into phases, saves an HTML mockup of each phase (static, animated, or a process diagram) in your project, and lets you approve each one or build straight through.",
+  "version": "1.0.0",
+  "author": {
+    "name": "Stefano Roncari"
+  },
+  "license": "MIT",
+  "keywords": [
+    "planning",
+    "mockups",
+    "phases",
+    "methodology",
+    "design-review"
+  ],
+  "homepage": "https://github.com/bb-stefano/passopasso",
+  "repository": "https://github.com/bb-stefano/passopasso"
+}
