@@ -1,6 +1,6 @@
 # Privacy policy: Passopasso
 
-Last updated: 10 December 2026
+Last updated: 13 December 2026
 
 Passopasso is a Claude plugin made of one skill: written instructions that tell Claude how to plan a build in
 phases and draw a mockup of each phase. It contains no code, no MCP servers, and no connectors.
@@ -13,4 +13,4 @@ phases and draw a mockup of each phase. It contains no code, no MCP servers, and
 - **Claude itself.** Your conversations with Claude are governed by Anthropic's own privacy policy, not by
   this plugin.
 
-Questions: open an issue at https://github.com/bb-stefano/passopasso/issues.
+Questions: contact the author, Stefano Roncari.

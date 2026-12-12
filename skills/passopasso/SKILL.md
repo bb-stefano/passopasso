@@ -15,7 +15,7 @@ phase write one line: what gets built, and how it will be verified.
 
 ## 2. Ask the mode, before any implementation
 
-Show the phase list, then ask one question (with AskUserQuestion where available):
+Show the phase list, then ask one question (with a multiple-choice question where available):
 
 - **Pause at each phase**: build the mockup of phase N, stop, and wait for approval (or changes) before
   implementing it. Then mockup N+1, and so on.
@@ -66,7 +66,7 @@ At the end, list the phases with their mockup paths and what was verified.
 ## Notes
 
 - The `passopasso/` folder is documentation for the user. Don't commit it unless they ask; if the project is a
-  git repo and it isn't ignored, ask once whether to add it to `.gitignore`.
+  git repo and git doesn't ignore it yet, ask once whether git should ignore it.
 - The mockups follow the project's own rules (brand colours, no outlines, real copy, no invented customer
   results) just like the real build.
 - Mode chosen once per request; the user can switch mid-way ("go ahead without stopping", "pause from here").

@@ -19,20 +19,9 @@ anything new, it splits the work into phases and shows you an accurate visual mo
 Approving a mockup means approving what will ship: if the build has to differ, Claude updates the mockup and
 tells you what changed. Small fixes and copy tweaks to existing work skip the method.
 
-## Install
+## Use
 
-In Claude Code:
-
-```
-/plugin marketplace add bb-stefano/passopasso
-/plugin install passopasso@passopasso
-```
-
-Then ask Claude to build something new. To make sure it always starts, you can add this to your `CLAUDE.md`:
-
-```
-Before building anything new, use the passopasso skill.
-```
+Add Passopasso from the Claude plugin directory, then ask Claude to build something new.
 
 ## Privacy
 
