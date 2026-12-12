@@ -21,7 +21,15 @@ tells you what changed. Small fixes and copy tweaks to existing work skip the me
 
 ## Privacy
 
-Passopasso collects no data and sends nothing anywhere. See [PRIVACY.md](PRIVACY.md).
+Passopasso is made only of written instructions for Claude: it contains no code and no connectors.
+
+- It does not collect, read or store personal data, and it has no server of its own. Nothing is sent to the
+  author or to any third party.
+- The mockups Claude writes are HTML files in a `passopasso/` folder inside your own project, on your own
+  machine. They are yours to keep or delete, and they load nothing from outside the file.
+- Your conversations with Claude are governed by Anthropic's own privacy policy, not by this plugin.
+
+Questions: contact the author, Stefano Roncari.
 
 ## License
 
