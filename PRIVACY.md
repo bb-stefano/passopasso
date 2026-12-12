@@ -3,13 +3,13 @@
 Last updated: 13 December 2026
 
 Passopasso is a Claude plugin made of one skill: written instructions that tell Claude how to plan a build in
-phases and draw a mockup of each phase. It contains no code, no MCP servers, and no connectors.
+phases and draw a mockup of each phase. It contains no code and no connectors.
 
 - **No data collection.** The plugin does not collect, read or store personal data, and it has no server of
   its own. Nothing is sent to the author or to any third party.
 - **Local files only.** The mockups Claude writes while following the skill are saved as HTML files in a
   `passopasso/` folder inside your own project, on your own machine. They are yours to keep or delete.
-- **No network calls.** The skill asks for self-contained mockups with no external fetches.
+- **Self-contained mockups.** The skill asks for mockups that load nothing from outside the file.
 - **Claude itself.** Your conversations with Claude are governed by Anthropic's own privacy policy, not by
   this plugin.
 
